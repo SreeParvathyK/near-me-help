@@ -1,0 +1,116 @@
+<!-- <copyright file="default-header.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<c-header position="sticky" class="header border-bottom p-0">
+  <c-container [fluid]="true" class="d-flex align-items-center gap-3 px-3 px-lg-4">
+    <button
+      [cSidebarToggle]="sidebarId"
+      aria-label="Toggle sidebar navigation"
+      cHeaderToggler
+      class="btn"
+      toggle="visible"
+      type="button"
+    >
+      <span class="menu-icon" aria-hidden="true"></span>
+    </button>
+
+    <a
+      class="brand-link fw-semibold text-body text-decoration-none"
+      routerLink="/"
+    >
+      Near Me Help
+    </a>
+
+    <div class="header-actions ms-auto">
+      @if (availableRoles.length > 1) {
+        <label class="visually-hidden" for="workspace-role">Choose workspace</label>
+        <select
+          id="workspace-role"
+          [ngModel]="activeRole"
+          aria-label="Choose workspace"
+          class="form-select form-select-sm role-select"
+          (ngModelChange)="switchRole($event)"
+        >
+          @for (role of availableRoles; track role) {
+            <option [value]="role">{{ roleLabels[role] }} workspace</option>
+          }
+        </select>
+      } @else {
+        <span class="small text-body-secondary d-none d-md-inline">
+          {{ roleLabels[activeRole] }} workspace
+        </span>
+      }
+      <div class="notification-menu">
+        <button
+          class="notification-button"
+          type="button"
+          aria-label="Open notifications"
+          [attr.aria-expanded]="notificationMenuOpen"
+          (click)="toggleNotifications()"
+        >
+          <span class="notification-bell" aria-hidden="true">🔔</span>
+          @if (unreadCount > 0) {
+            <span class="notification-badge">{{ unreadCount > 99 ? '99+' : unreadCount }}</span>
+          }
+        </button>
+        @if (notificationMenuOpen) {
+          <section class="notification-dropdown card" aria-label="Notifications">
+            <div class="notification-heading">
+              <h2 class="h6 mb-0">Notifications</h2>
+              <button
+                class="btn btn-link btn-sm"
+                type="button"
+                [disabled]="notificationUpdating || unreadCount === 0"
+                (click)="markAllNotificationsRead()"
+              >Mark all as read</button>
+            </div>
+            @if (notificationError) {
+              <div class="alert alert-danger m-3" role="alert">{{ notificationError }}</div>
+            }
+            @if (notificationLoading) {
+              <p class="text-body-secondary p-3 mb-0" role="status">Loading notifications…</p>
+            } @else if (notifications.length) {
+              <div class="notification-list">
+                @for (notification of notifications; track notification.id) {
+                  <button
+                    class="notification-item"
+                    [class.notification-item-unread]="!notification.isRead"
+                    type="button"
+                    [disabled]="notificationUpdating"
+                    (click)="openNotification(notification)"
+                  >
+                    <span class="notification-state" aria-hidden="true"></span>
+                    <span class="notification-content">
+                      <strong>{{ notification.title }}</strong>
+                      <span>{{ notification.message }}</span>
+                      <small>{{ formatNotificationDate(notification.createdAt) }}</small>
+                    </span>
+                    <span class="visually-hidden">{{ notification.isRead ? 'Read' : 'Unread' }}</span>
+                  </button>
+                }
+              </div>
+            } @else if (!notificationError) {
+              <p class="text-body-secondary p-3 mb-0">No notifications yet.</p>
+            }
+          </section>
+        }
+      </div>
+      @if (showProfileLink) {
+        <a
+          class="profile-link"
+          [routerLink]="['/', activeRole, 'profile']"
+          aria-label="Open profile"
+        >
+          <span class="profile-avatar" aria-hidden="true">{{ profileInitials }}</span>
+          <span class="d-none d-sm-inline">{{ fullName }}</span>
+        </a>
+      } @else {
+        <span class="profile-link" aria-label="Signed in profile">
+          <span class="profile-avatar" aria-hidden="true">{{ profileInitials }}</span>
+          <span class="d-none d-sm-inline">{{ fullName }}</span>
+        </span>
+      }
+      <button class="btn btn-link btn-sm d-none d-md-inline-block sign-out-link" type="button" (click)="signOut()">Sign out</button>
+    </div>
+  </c-container>
+</c-header>

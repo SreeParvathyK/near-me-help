@@ -1,0 +1,356 @@
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfoInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfo.cs
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.CoreCompileInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.sourcelink.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Development.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Integration.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\appsettings.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Production.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.exe
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.deps.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.AssemblyReference.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\scopedcss\bundle\LocalService.Api.styles.css
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.development.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\swae.build.ex.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.Up2Date
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\refint\LocalService.Api.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\Api.genruntimeconfig.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Api\obj\Debug\net10.0\ref\LocalService.Api.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Development.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Integration.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\appsettings.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Production.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.exe
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.deps.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.runtimeconfig.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.AssemblyReference.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfoInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfo.cs
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.CoreCompileInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.sourcelink.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\scopedcss\bundle\LocalService.Api.styles.css
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.development.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\swae.build.ex.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.Up2Date
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\refint\LocalService.Api.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\Api.genruntimeconfig.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\obj\Debug\net10.0\ref\LocalService.Api.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Integration.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\appsettings.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\appsettings.Production.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.exe
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.deps.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Api.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Application.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.AssemblyReference.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfoInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.AssemblyInfo.cs
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.CoreCompileInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.sourcelink.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\scopedcss\bundle\LocalService.Api.styles.css
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.csproj.Up2Date
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\refint\LocalService.Api.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\LocalService.Api.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\Api.genruntimeconfig.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\obj\Debug\net10.0\ref\LocalService.Api.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Npgsql.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Humanizer.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Api\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\appsettings.Development.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\appsettings.Integration.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\appsettings.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\appsettings.Production.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\appsettings.Integration.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\appsettings.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\appsettings.Production.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Api.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Api.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Api.pdb
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\appsettings.Development.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\appsettings.Integration.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\appsettings.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\appsettings.Production.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\appsettings.Integration.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\appsettings.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\appsettings.Production.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\bin\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Api.staticwebassets.endpoints.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Api.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Api.runtimeconfig.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Api.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Api.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Humanizer.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Npgsql.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.CodeDom.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Infrastructure.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Application.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Infrastructure.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Api\bin\Debug\net10.0\LocalService.Domain.pdb

@@ -1,0 +1,42 @@
+/* <copyright file="default-layout.component.css" justification="For M.Tech final year academic dissertation"> */
+/* Copyright (c) 2026-2027 Sreeparvathy K */
+/* </copyright> */
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.workspace-wrapper {
+  min-width: 0;
+  transition: margin-left 0.2s ease;
+}
+
+.workspace-container {
+  padding-block: 1.5rem;
+}
+
+.app-brand {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sidebar-toggler {
+  cursor: pointer;
+}
+
+@media (min-width: 992px) {
+  .workspace-wrapper {
+    margin-left: var(--cui-sidebar-width, 16rem);
+  }
+
+  #app-sidebar.sidebar-narrow + .workspace-wrapper {
+    margin-left: var(--cui-sidebar-narrow-width, 4rem);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .workspace-container {
+    padding-block: 1.25rem;
+  }
+}

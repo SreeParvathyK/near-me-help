@@ -1,0 +1,259 @@
+<!-- <copyright file="auth-page.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<div class="auth-page">
+  <section class="auth-intro">
+    <a class="auth-brand" routerLink="/">
+      <span class="brand-mark">N</span>
+      Near Me Help
+    </a>
+    <div>
+      <span class="eyebrow">YOUR LOCAL SERVICE COMMUNITY</span>
+      <h1>{{ isLogin ? 'Welcome back.' : isProviderRegistration ? 'Grow your local service.' : 'Get started with local help.' }}</h1>
+      <p>
+        {{ isLogin
+          ? 'Sign in to continue to your workspace or booking request.'
+          : 'Create your Near Me Help account with the details below.' }}
+      </p>
+      <ul class="auth-benefits">
+        <li>Compare nearby service providers</li>
+        <li>Keep service requests and reviews together</li>
+        <li>Browse the public directory without signing in</li>
+      </ul>
+    </div>
+    <a class="back-home-link" routerLink="/">← Back to the public home page</a>
+  </section>
+
+  <section class="auth-form-panel">
+    @if (registrationSubmitted) {
+      <div class="registration-success" role="status">
+        <div class="success-icon">✓</div>
+        <h2>{{ isProviderRegistration ? 'Provider account created' : 'Account created' }}</h2>
+        <p>{{ message }}</p>
+        <button class="btn btn-primary w-100" type="button" (click)="continueFromRegistration()">
+          Open {{ workspaceChoices.length ? roleLabels[workspaceChoices[0]!].toLowerCase() : '' }} workspace
+        </button>
+        <a class="text-link d-block text-center mt-3" routerLink="/">Return to public browsing</a>
+      </div>
+    } @else if (isLogin && workspaceChoices.length > 0) {
+      <div class="registration-success" role="status">
+        <div class="success-icon">✓</div>
+        <h2>Choose a workspace</h2>
+        <p>Your account has access to more than one Near Me Help workspace.</p>
+        @if (errorMessage) {
+          <div class="alert alert-warning mt-3" role="alert">{{ errorMessage }}</div>
+        }
+        <div class="d-grid gap-2 mt-3">
+          @for (role of workspaceChoices; track role) {
+            <button class="btn btn-primary" type="button" (click)="chooseWorkspace(role)">
+              {{ roleLabels[role] }} workspace
+            </button>
+          }
+        </div>
+      </div>
+    } @else if (isLogin) {
+      <div class="auth-form-heading">
+        <span class="eyebrow">ACCOUNT ACCESS</span>
+        <h2>Sign in</h2>
+        <p>Use your registered email address and password.</p>
+      </div>
+      @if (errorMessage) {
+        <div class="alert alert-danger" role="alert">{{ errorMessage }}</div>
+      }
+      @if (roleIsRequired) {
+        <div class="form-hint mb-3">
+          This action requires {{ requiredRoleLabel?.toLowerCase() }} workspace access.
+        </div>
+      }
+      <form (ngSubmit)="submitLogin()" #loginForm="ngForm">
+        <label class="form-label" for="login-email">Email address</label>
+        <input
+          id="login-email"
+          [(ngModel)]="email"
+          class="form-control"
+          name="email"
+          placeholder="you@example.com"
+          required
+          maxlength="256"
+          type="email"
+        />
+        @for (message of fieldMessages('Email'); track message) {
+          <div class="text-danger small mt-1">{{ message }}</div>
+        }
+
+        <label class="form-label mt-3" for="login-password">Password</label>
+        <div class="password-field">
+          <input
+            id="login-password"
+            [(ngModel)]="password"
+            class="form-control"
+            name="password"
+            placeholder="Your password"
+            required
+            maxlength="128"
+            [type]="passwordVisible ? 'text' : 'password'"
+          />
+          <button
+            class="password-visibility-button"
+            type="button"
+            [attr.aria-label]="passwordVisible ? 'Hide password' : 'Show password'"
+            [attr.aria-pressed]="passwordVisible"
+            (click)="togglePasswordVisibility()"
+          >
+            {{ passwordVisible ? '◉' : '◎' }}
+          </button>
+        </div>
+        @for (message of fieldMessages('Password'); track message) {
+          <div class="text-danger small mt-1">{{ message }}</div>
+        }
+
+        <button
+          class="btn btn-primary w-100 mt-3"
+          [disabled]="loginForm.invalid || isSubmitting"
+          type="submit"
+        >
+          {{ isSubmitting ? 'Signing in…' : 'Sign in' }}
+        </button>
+      </form>
+      <div class="auth-switch">
+        New to Near Me Help?
+        <a routerLink="/register/customer">Create a customer account</a>
+      </div>
+      <div class="provider-signup-link">
+        Offer local services? <a routerLink="/register/provider">Register as a provider</a>
+      </div>
+    } @else {
+      <div class="auth-form-heading">
+        <span class="eyebrow">{{ isProviderRegistration ? 'SERVICE PROVIDER' : 'CUSTOMER' }} REGISTRATION</span>
+        <h2>{{ isProviderRegistration ? 'Create a provider profile' : 'Create your account' }}</h2>
+        <p>
+          {{ isProviderRegistration
+            ? 'Create your provider account. New profiles require verification before public discovery.'
+            : 'Set up a profile to request services and share reviews.' }}
+        </p>
+      </div>
+      @if (errorMessage) {
+        <div class="alert alert-danger" role="alert">{{ errorMessage }}</div>
+      }
+      <form (ngSubmit)="submitRegistration()" #registrationForm="ngForm">
+        <label class="form-label" for="registration-name">Full name</label>
+        <input
+          id="registration-name"
+          [(ngModel)]="fullName"
+          class="form-control"
+          name="fullName"
+          placeholder="Your name"
+          required
+          maxlength="100"
+        />
+        @for (message of fieldMessages('FullName'); track message) {
+          <div class="text-danger small mt-1">{{ message }}</div>
+        }
+
+        <label class="form-label mt-3" for="registration-email">Email address</label>
+        <input
+          id="registration-email"
+          [(ngModel)]="email"
+          class="form-control"
+          name="email"
+          placeholder="you@example.com"
+          required
+          maxlength="256"
+          type="email"
+        />
+        @for (message of fieldMessages('Email'); track message) {
+          <div class="text-danger small mt-1">{{ message }}</div>
+        }
+
+        <label class="form-label mt-3" for="registration-password">Password</label>
+        <div class="password-field">
+          <input
+            id="registration-password"
+            [(ngModel)]="password"
+            class="form-control"
+            name="password"
+            placeholder="Choose a secure password"
+            required
+            maxlength="128"
+            [type]="passwordVisible ? 'text' : 'password'"
+          />
+          <button
+            class="password-visibility-button"
+            type="button"
+            [attr.aria-label]="passwordVisible ? 'Hide password' : 'Show password'"
+            [attr.aria-pressed]="passwordVisible"
+            (click)="togglePasswordVisibility()"
+          >
+            {{ passwordVisible ? '◉' : '◎' }}
+          </button>
+        </div>
+        @for (message of fieldMessages('Password'); track message) {
+          <div class="text-danger small mt-1">{{ message }}</div>
+        }
+
+        @if (isProviderRegistration) {
+          <div class="row g-3 mt-0">
+            <div class="col-12 col-md-6">
+              <label class="form-label mt-3" for="provider-city">City</label>
+              <input id="provider-city" [(ngModel)]="city" class="form-control" name="city" required maxlength="200" />
+              @for (message of fieldMessages('City'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label mt-3" for="provider-state">State</label>
+              <input id="provider-state" [(ngModel)]="state" class="form-control" name="state" required maxlength="200" />
+              @for (message of fieldMessages('State'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label mt-3" for="provider-country">Country</label>
+              <input id="provider-country" [(ngModel)]="country" class="form-control" name="country" required maxlength="200" />
+              @for (message of fieldMessages('Country'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label mt-3" for="provider-locality">Locality <span class="fw-normal">(optional)</span></label>
+              <input id="provider-locality" [(ngModel)]="locality" class="form-control" name="locality" maxlength="200" />
+              @for (message of fieldMessages('Locality'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label mt-3" for="provider-postal-code">Postal code <span class="fw-normal">(optional)</span></label>
+              <input id="provider-postal-code" [(ngModel)]="postalCode" class="form-control" name="postalCode" maxlength="32" />
+              @for (message of fieldMessages('PostalCode'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+            <div class="col-12">
+              <label class="form-label mt-3" for="provider-bio">Bio <span class="fw-normal">(optional)</span></label>
+              <textarea id="provider-bio" [(ngModel)]="bio" class="form-control" name="bio" maxlength="2000" rows="3"></textarea>
+              @for (message of fieldMessages('Bio'); track message) {
+                <div class="text-danger small mt-1">{{ message }}</div>
+              }
+            </div>
+          </div>
+        }
+
+        <div class="form-check mt-3">
+          <input id="accept-terms" [(ngModel)]="acceptedTerms" class="form-check-input" name="acceptedTerms" required type="checkbox" />
+          <label class="form-check-label small" for="accept-terms">I agree to the terms and privacy notice.</label>
+        </div>
+
+        <button
+          class="btn btn-primary w-100 mt-3"
+          [disabled]="registrationForm.invalid || isSubmitting"
+          type="submit"
+        >
+          {{ isSubmitting ? 'Creating account…' : isProviderRegistration ? 'Create provider account' : 'Create customer account' }}
+        </button>
+      </form>
+      <div class="auth-switch">
+        Already have an account? <a routerLink="/login">Sign in</a>
+      </div>
+    }
+  </section>
+</div>

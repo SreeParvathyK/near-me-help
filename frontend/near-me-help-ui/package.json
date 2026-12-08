@@ -17,6 +17,11 @@
     "@angular/forms": "^22.2.0",
     "@angular/platform-browser": "^22.2.0",
     "@angular/router": "^22.2.0",
+    "@angular/aria": "22.2.6",
+    "@angular/cdk": "22.2.6",
+    "@coreui/angular": "5.7.37",
+    "@coreui/coreui": "^5.9.1",
+    "@coreui/icons-angular": "5.7.37",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
@@ -27,6 +32,7 @@
     "jsdom": "^30.0.0",
     "prettier": "^3.8.1",
     "typescript": "~6.0.2",
+    "vite": "^8.3.8",
     "vitest": "^5.0.0"
   }
 }

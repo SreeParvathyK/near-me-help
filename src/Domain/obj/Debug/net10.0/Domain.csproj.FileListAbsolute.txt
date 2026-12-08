@@ -1,0 +1,44 @@
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.deps.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\refint\LocalService.Domain.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Domain\obj\Debug\net10.0\ref\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.deps.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\refint\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\ref\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.deps.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\bin\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\refint\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\ref\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Domain\obj\Debug\net10.0\Domain.csproj.AssemblyReference.cache
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Domain.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Domain.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Domain.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Domain\obj\Debug\net10.0\Domain.csproj.AssemblyReference.cache

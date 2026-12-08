@@ -2,6 +2,12 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.7.
 
+## Near Me Help demo UI
+
+The public experience is available at `/`, with guest service discovery at `/services` and provider details at `/providers/:providerId`. Sign-in and customer/provider registration are mock UI flows at `/login`, `/register/customer` and `/register/provider`.
+
+The Customer, Service Provider and Administrator workspaces are available under `/customer`, `/provider` and `/admin`. The role selector is for demonstration only. Booking, reviews and workspace routes require an in-memory demo role; no account, booking, registration or review data is persisted, and provider verification is not performed.
+
 ## Development server
 
 To start a local development server, run:

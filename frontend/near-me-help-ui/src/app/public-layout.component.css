@@ -1,0 +1,125 @@
+/* <copyright file="public-layout.component.css" justification="For M.Tech final year academic dissertation"> */
+/* Copyright (c) 2026-2027 Sreeparvathy K */
+/* </copyright> */
+:host {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.public-header {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  border-bottom: 1px solid #e8ebf2;
+  background: rgb(255 255 255 / 96%);
+  backdrop-filter: blur(12px);
+}
+
+.public-header-inner,
+.public-footer-inner {
+  display: flex;
+  width: min(100% - 2rem, 1200px);
+  min-height: 4.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 0 auto;
+}
+
+.public-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #23314a;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: #355eb7;
+  color: #fff;
+  font-weight: 800;
+}
+
+.public-navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.7rem, 2vw, 1.6rem);
+}
+
+.public-navigation > a:not(.btn) {
+  color: #4c5a70;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.public-navigation > a.active,
+.public-navigation > a:hover {
+  color: #3158ad;
+}
+
+.public-main {
+  flex: 1;
+}
+
+.public-footer {
+  border-top: 1px solid #e8ebf2;
+  background: #fff;
+}
+
+.public-footer-inner {
+  min-height: 3.75rem;
+  color: #738095;
+  font-size: 0.75rem;
+}
+
+.public-footer a {
+  color: #4566b1;
+}
+
+@media (max-width: 640px) {
+  .public-header-inner,
+  .public-footer-inner {
+    width: calc(100% - 1.25rem);
+  }
+
+  .public-header-inner {
+    min-height: 4rem;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding-block: 0.5rem;
+  }
+
+  .public-navigation {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.4rem;
+  }
+
+  .public-navigation > a:not(.btn) {
+    font-size: 0.78rem;
+  }
+
+  .public-navigation .btn {
+    padding-inline: 0.55rem;
+    font-size: 0.75rem;
+  }
+
+  .public-footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.3rem;
+    padding-block: 0.8rem;
+  }
+}

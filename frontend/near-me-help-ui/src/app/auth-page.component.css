@@ -1,0 +1,221 @@
+/* <copyright file="auth-page.component.css" justification="For M.Tech final year academic dissertation"> */
+/* Copyright (c) 2026-2027 Sreeparvathy K */
+/* </copyright> */
+:host {
+  display: block;
+}
+
+.auth-page {
+  display: grid;
+  width: min(100% - 2rem, 1100px);
+  min-height: 42rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(22rem, 1.1fr);
+  align-items: stretch;
+  gap: clamp(2rem, 7vw, 6rem);
+  margin: 2.5rem auto;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #e7ebf2;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 1rem 3rem rgb(35 49 74 / 7%);
+}
+
+.auth-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #23314a;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: #355eb7;
+  color: #fff;
+}
+
+.eyebrow {
+  color: #4b67a7;
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+}
+
+.auth-intro h1 {
+  max-width: 25rem;
+  margin: 0.7rem 0;
+  color: #23314a;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1.08;
+}
+
+.auth-intro p,
+.auth-form-heading p,
+.registration-success p {
+  color: #708096;
+  line-height: 1.6;
+}
+
+.auth-benefits {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.5rem 0 0;
+  padding-left: 1.15rem;
+  color: #4c5b72;
+  font-size: 0.9rem;
+}
+
+.back-home-link,
+.auth-switch a,
+.provider-signup-link a,
+.text-link {
+  color: #355eb7;
+  font-size: 0.85rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.auth-form-panel {
+  align-self: center;
+  width: 100%;
+  max-width: 30rem;
+  margin: 0 auto;
+}
+
+.auth-form-heading {
+  margin-bottom: 1.5rem;
+}
+
+.auth-form-heading h2,
+.registration-success h2 {
+  margin: 0.45rem 0;
+  color: #23314a;
+  font-size: 1.7rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.auth-form-heading p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.auth-form-panel .form-control,
+.auth-form-panel .form-select {
+  min-height: 2.7rem;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .form-control {
+  padding-right: 3rem;
+}
+
+.password-visibility-button {
+  position: absolute;
+  top: 50%;
+  right: 0.35rem;
+  display: grid;
+  width: 2.35rem;
+  height: 2.35rem;
+  padding: 0;
+  transform: translateY(-50%);
+  place-items: center;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: #5b6980;
+  cursor: pointer;
+}
+
+.password-visibility-button:hover {
+  background: #f0f3f8;
+  color: #355eb7;
+}
+
+.password-visibility-button:focus-visible {
+  outline: 2px solid #355eb7;
+  outline-offset: 1px;
+}
+
+.form-label {
+  color: #43536b;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.form-hint {
+  color: #7a8799;
+  font-size: 0.75rem;
+}
+
+.auth-switch,
+.provider-signup-link {
+  margin-top: 1.25rem;
+  color: #6f7d91;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.provider-signup-link {
+  margin-top: 0.75rem;
+}
+
+.registration-success {
+  padding: 1.5rem;
+  border: 1px solid #dfe9e3;
+  border-radius: 1rem;
+  background: #f5faf7;
+}
+
+.success-icon {
+  display: grid;
+  width: 2.6rem;
+  height: 2.6rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #dff3e8;
+  color: #268351;
+  font-size: 1.25rem;
+  font-weight: 750;
+}
+
+@media (max-width: 760px) {
+  .auth-page {
+    width: min(100% - 1.25rem, 34rem);
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-block: 1rem;
+    padding: 1.25rem;
+  }
+
+  .auth-intro {
+    gap: 1.5rem;
+    padding: 0;
+  }
+
+  .auth-intro > div {
+    display: none;
+  }
+
+  .auth-form-panel {
+    max-width: none;
+  }
+}

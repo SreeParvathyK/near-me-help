@@ -1,0 +1,309 @@
+/* <copyright file="home-page.component.css" justification="For M.Tech final year academic dissertation"> */
+/* Copyright (c) 2026-2027 Sreeparvathy K */
+/* </copyright> */
+:host {
+  display: block;
+}
+
+.home-page {
+  width: min(100% - 2rem, 1200px);
+  margin: 0 auto;
+  color: #23314a;
+}
+
+.home-hero {
+  display: grid;
+  min-height: 29rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+  align-items: center;
+  gap: 3rem;
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.hero-copy h1 {
+  max-width: 42rem;
+  margin: 0.8rem 0 1rem;
+  font-size: clamp(2.2rem, 5vw, 3.75rem);
+  font-weight: 750;
+  letter-spacing: -0.055em;
+  line-height: 1.06;
+}
+
+.hero-copy > p {
+  max-width: 38rem;
+  margin-bottom: 1.6rem;
+  color: #68768b;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+.eyebrow {
+  color: #4b67a7;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.11em;
+}
+
+.home-search {
+  max-width: 60rem;
+  border: 1px solid #e7ebf2;
+  box-shadow: 0 0.8rem 2.5rem rgb(35 49 74 / 8%);
+}
+
+.search-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.7fr) auto;
+  align-items: end;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.search-fields label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #54627a;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.search-fields .btn {
+  min-height: 2.45rem;
+  white-space: nowrap;
+}
+
+.guest-note {
+  display: block;
+  padding: 0 1rem 0.85rem;
+  color: #748196;
+  font-size: 0.75rem;
+}
+
+.hero-aside {
+  position: relative;
+  display: grid;
+  min-height: 20rem;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at 70% 22%, rgb(255 255 255 / 82%) 0 2px, transparent 3px),
+    linear-gradient(145deg, #dce8ff, #eff4ff 58%, #e0f2ed);
+}
+
+.hero-card {
+  position: relative;
+  z-index: 1;
+  width: min(78%, 20rem);
+  padding: 1.5rem;
+  border-radius: 1.2rem;
+  background: rgb(255 255 255 / 94%);
+  box-shadow: 0 1.2rem 3rem rgb(44 66 111 / 16%);
+}
+
+.hero-card-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 0.9rem;
+  background: #edf2ff;
+  color: #3e61b1;
+  font-size: 1.5rem;
+}
+
+.hero-card-title {
+  margin-top: 1.1rem;
+  font-weight: 700;
+}
+
+.hero-card-location,
+.featured-location {
+  color: #748196;
+  font-size: 0.8rem;
+}
+
+.hero-rating,
+.featured-rating {
+  margin-top: 1rem;
+  color: #a76e13;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.featured-rating span {
+  color: #748196;
+  font-weight: 400;
+}
+
+.home-section {
+  padding-block: 2.4rem;
+}
+
+.section-title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.section-title-row h2,
+.join-banner h2 {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.35rem, 2.6vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.text-link {
+  color: #355eb7;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.category-card {
+  display: flex;
+  min-height: 5.5rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #e7ebf2;
+  border-radius: 0.9rem;
+  background: #fff;
+  color: #33435c;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.category-icon {
+  display: grid;
+  width: 2.7rem;
+  height: 2.7rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 0.75rem;
+  background: #edf2ff;
+  color: #355eb7;
+  font-size: 1.2rem;
+}
+
+.category-name {
+  flex: 1;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.featured-provider {
+  border: 1px solid #e7ebf2;
+  border-radius: 0.85rem;
+}
+
+.provider-avatar {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8efff;
+  color: #3559a8;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.step-card {
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid #e7ebf2;
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.step-card h3 {
+  margin: 0.6rem 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.step-card p,
+.join-banner p {
+  margin: 0;
+  color: #748196;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.join-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 2rem 0 3rem;
+  padding: clamp(1.4rem, 4vw, 2.5rem);
+  border-radius: 1.2rem;
+  background: #243b68;
+  color: #fff;
+}
+
+.join-banner .eyebrow {
+  color: #b7c8ec;
+}
+
+.join-banner h2 {
+  margin-bottom: 0.5rem;
+}
+
+.join-banner p {
+  color: #d3ddf0;
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.75fr);
+    gap: 1.5rem;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .home-page {
+    width: calc(100% - 1.25rem);
+  }
+
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding-block: 2.2rem;
+  }
+
+  .hero-aside {
+    min-height: 15rem;
+  }
+
+  .search-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .search-submit {
+    width: 100%;
+  }
+
+  .section-title-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .join-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,1191 @@
+<!-- <copyright file="workspace-page.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<div class="workspace-page">
+  <header class="page-heading">
+    <div>
+      <div class="eyebrow">{{ roleLabel }} workspace</div>
+      <h1>{{ displayTitle }}</h1>
+      <p>{{ description }}</p>
+    </div>
+  </header>
+
+  @if (notice) {
+    <div class="alert alert-info d-flex align-items-start justify-content-between gap-3" role="status">
+      <span>{{ notice }}</span>
+      <button
+        type="button"
+        class="btn-close"
+        aria-label="Dismiss message"
+        (click)="notice = ''"
+      ></button>
+    </div>
+  }
+
+  @if (metrics.length > 0) {
+    <div class="row g-3 mb-4">
+      @for (metric of metrics; track metric.label) {
+        <div class="col-12 col-md-4">
+          <article class="card metric-card h-100">
+            <div class="card-body">
+              <div class="metric-label">{{ metric.label }}</div>
+              <div class="metric-value">{{ metric.value }}</div>
+              <div class="metric-detail">{{ metric.detail }}</div>
+            </div>
+          </article>
+        </div>
+      }
+    </div>
+  }
+
+  @switch (pageId) {
+    @case ('customer-dashboard') {
+      <section class="card discovery-card mb-4">
+        <div class="card-body p-4 p-lg-5">
+          <div class="eyebrow text-primary">LOCAL HELP, MADE SIMPLE</div>
+          <h2 class="h3 mt-2">What can we help you with?</h2>
+          <p class="text-body-secondary mb-4">
+            Describe a home service you need and find a nearby professional.
+          </p>
+          <div class="discovery-search">
+            <label class="visually-hidden" for="dashboard-search">Search services</label>
+            <input
+              id="dashboard-search"
+              [(ngModel)]="searchQuery"
+              class="form-control form-control-lg"
+              name="dashboardSearch"
+              placeholder="Enter a service-area city"
+              type="search"
+            />
+            <a
+              class="btn btn-primary btn-lg"
+              [queryParams]="searchQuery ? { city: searchQuery } : null"
+              routerLink="/customer/services"
+            >Find a provider</a>
+          </div>
+          <div class="quick-categories mt-3">
+            <span class="text-body-secondary small">Popular:</span>
+            @for (category of discoveryCategories; track category.id) {
+              <a class="category-chip" [queryParams]="{ categoryId: category.id }" routerLink="/customer/services">{{ category.name }}</a>
+            }
+          </div>
+          <hr class="my-4" />
+          <div aria-labelledby="ai-request-heading">
+            <h3 class="h5 mb-1" id="ai-request-heading">AI-assisted request</h3>
+            <p class="text-body-secondary small">
+              Describe what you need to find a matching category and service. This does not create a service request or booking.
+            </p>
+            <label class="form-label" for="ai-request-text">Describe the work</label>
+            <textarea
+              id="ai-request-text"
+              [(ngModel)]="aiRequestText"
+              class="form-control"
+              name="aiRequestText"
+              maxlength="2000"
+              rows="3"
+              placeholder="Describe the issue in everyday language."
+            ></textarea>
+            @if (aiUnderstandingError) {
+              <div class="alert alert-danger mt-3 mb-0" role="alert">{{ aiUnderstandingError }}</div>
+            }
+            <button
+              class="btn btn-outline-primary mt-3"
+              type="button"
+              [disabled]="aiUnderstandingLoading || !aiRequestText.trim()"
+              (click)="understandRequest()"
+            >
+              {{ aiUnderstandingLoading ? 'Understanding…' : 'Understand My Request' }}
+            </button>
+            @if (aiUnderstandingResult; as aiResult) {
+              <dl class="row g-2 mt-3 mb-0">
+                @if (aiResult.matched) {
+                  <dt class="col-4">Category</dt><dd class="col-8">{{ aiResult.categoryName }}</dd>
+                  <dt class="col-4">Service</dt><dd class="col-8">{{ aiResult.serviceName }}</dd>
+                }
+                <dt class="col-4">Problem</dt><dd class="col-8">{{ aiResult.problem }}</dd>
+                <dt class="col-4">Urgency</dt><dd class="col-8">{{ aiResult.urgency || 'Not specified' }}</dd>
+              </dl>
+              @if (aiResult.matched && aiResult.categoryId && aiResult.serviceId) {
+                <a
+                  class="btn btn-primary mt-3"
+                  [queryParams]="{ categoryId: aiResult.categoryId, serviceId: aiResult.serviceId }"
+                  routerLink="/customer/services"
+                >Find Providers</a>
+              } @else {
+                <div class="alert alert-warning mt-3 mb-0" role="status">
+                  <p class="mb-2">We couldn't confidently match your request to an available service. Please select a category and service manually.</p>
+                  <a class="btn btn-outline-primary btn-sm" routerLink="/customer/services">Select manually</a>
+                </div>
+              }
+            }
+          </div>
+        </div>
+      </section>
+
+      <div class="section-heading">
+        <div>
+          <h2 class="h5 mb-1">Coming up</h2>
+          <p class="text-body-secondary mb-0">Your next confirmed appointment</p>
+        </div>
+        <a class="text-link" routerLink="/customer/bookings">View all bookings</a>
+      </div>
+      @if (customerBookingsLoading) {
+        <section class="card"><div class="card-body" role="status">Loading your upcoming booking…</div></section>
+      } @else if (customerBookingsError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <span>{{ customerBookingsError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadCustomerBookings()">Retry</button>
+        </div>
+      } @else if (upcomingCustomerBooking; as booking) {
+        <article class="card booking-highlight">
+          <div class="card-body d-flex flex-wrap align-items-center gap-3">
+            <div class="date-tile">
+              <span>{{ booking.serviceRequest.preferredDate }}</span>
+            </div>
+            <div class="flex-grow-1">
+              <div class="fw-semibold">{{ booking.serviceRequest.serviceName || booking.serviceRequest.originalDescription }}</div>
+              <div class="text-body-secondary small">
+                with {{ providerName(booking.providerId) }} · {{ formatTime(booking.serviceRequest.preferredStartTime) }}
+              </div>
+            </div>
+            <span [class]="'status-pill ' + statusClass(booking.status)">{{ booking.status }}</span>
+          </div>
+        </article>
+      } @else {
+        <div class="empty-state card">
+          <div class="card-body">
+            <h2 class="h5">No upcoming confirmed appointments.</h2>
+            <p class="text-body-secondary mb-0">Only pending or accepted bookings appear here.</p>
+          </div>
+        </div>
+      }
+    }
+
+    @case ('customer-services') {
+      <section class="card filter-panel mb-4">
+        <div class="card-body">
+          @if (catalogueLoading) {
+            <div class="text-body-secondary" role="status">Loading the service catalogue…</div>
+          } @else if (catalogueError) {
+            <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3 mb-0" role="alert">
+              <span>{{ catalogueError }}</span>
+              <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadCatalogue()">Retry</button>
+            </div>
+          } @else {
+            <form class="row g-3 align-items-end" (ngSubmit)="searchProviders()">
+              <div class="col-12 col-lg-4">
+                <label class="form-label" for="category-filter">Service category</label>
+                <select
+                  id="category-filter"
+                  [(ngModel)]="selectedCategoryId"
+                  class="form-select"
+                  name="categoryId"
+                  (ngModelChange)="onCategoryChange()"
+                >
+                  <option value="">Any category</option>
+                  @for (category of discoveryCategories; track category.id) {
+                    <option [value]="category.id">{{ category.name }}</option>
+                  }
+                </select>
+              </div>
+              <div class="col-12 col-lg-4">
+                <label class="form-label" for="service-filter">Service</label>
+                <select
+                  id="service-filter"
+                  [(ngModel)]="selectedServiceId"
+                  class="form-select"
+                  name="serviceId"
+                  [disabled]="!selectedCategoryId"
+                >
+                  <option value="">Any service in category</option>
+                  @for (service of catalogueServices; track service.id) {
+                    <option [value]="service.id">{{ service.name }}</option>
+                  }
+                </select>
+              </div>
+              <div class="col-12 col-lg-4">
+                <label class="form-label" for="provider-city">Service-area city</label>
+                <input
+                  id="provider-city"
+                  [(ngModel)]="searchCity"
+                  class="form-control"
+                  name="city"
+                  placeholder="e.g. Bengaluru"
+                  maxlength="200"
+                  type="search"
+                />
+              </div>
+              <div class="col-12 col-lg-4">
+                <label class="form-label" for="availability-day">Available day</label>
+                <select id="availability-day" [(ngModel)]="selectedDayOfWeek" class="form-select" name="dayOfWeek">
+                  <option value="">Any day</option>
+                  <option>Sunday</option>
+                  <option>Monday</option>
+                  <option>Tuesday</option>
+                  <option>Wednesday</option>
+                  <option>Thursday</option>
+                  <option>Friday</option>
+                  <option>Saturday</option>
+                </select>
+              </div>
+              <div class="col-12 col-lg-4 d-grid">
+                <button
+                  class="btn btn-primary"
+                  [disabled]="!selectedCategoryId && !selectedServiceId && !searchCity.trim()"
+                  type="submit"
+                >Search providers</button>
+              </div>
+              <div class="col-12">
+                <p class="form-hint mb-0">Choose a category or service, or enter a city to find local providers.</p>
+              </div>
+            </form>
+          }
+        </div>
+      </section>
+
+      <div class="section-heading">
+        <div>
+          <h2 class="h5 mb-1">Approved providers</h2>
+          <p class="text-body-secondary mb-0">
+            @if (discoverySearched) {
+              {{ discoveryTotalCount }} provider{{ discoveryTotalCount === 1 ? '' : 's' }} found
+            } @else {
+              Select supported discovery filters to begin
+            }
+          </p>
+        </div>
+        @if (searchCity) {
+          <span class="location-label">⌖ {{ searchCity }}</span>
+        }
+      </div>
+
+      @if (discoveryLoading) {
+        <div class="card"><div class="card-body" role="status">Loading approved providers…</div></div>
+      } @else if (discoveryError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3" role="alert">
+          <span>{{ discoveryError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviders()">Retry</button>
+        </div>
+      } @else if (!discoverySearched) {
+        <div class="empty-state card">
+          <div class="card-body">
+            <h2 class="h5">Choose a category, service or city</h2>
+            <p class="text-body-secondary mb-0">Select a category, service or city to begin your search.</p>
+          </div>
+        </div>
+      } @else if (discoveryProviders.length > 0) {
+        <div class="row g-3">
+          @for (provider of discoveryProviders; track provider.providerId) {
+            <div class="col-12 col-xl-6">
+              <article class="card provider-card h-100">
+                <div class="card-body">
+                  <div class="d-flex gap-3">
+                    <div class="provider-avatar">{{ providerInitials(provider.fullName) }}</div>
+                    <div class="flex-grow-1 min-w-0">
+                      <div class="d-flex flex-wrap align-items-center gap-2">
+                        <h3 class="h6 mb-0">{{ provider.fullName }}</h3>
+                        <span class="verified-label">✓ Approved</span>
+                      </div>
+                      <div class="text-body-secondary small mt-1">
+                        {{ provider.services.length }} supported service{{ provider.services.length === 1 ? '' : 's' }}
+                      </div>
+                    </div>
+                  </div>
+                  <p class="provider-description mt-3 mb-3">
+                    {{ provider.bio || 'No public biography provided.' }}
+                  </p>
+                  <div class="provider-facts">
+                    <span>⌖ {{ providerLocation(provider) }}</span>
+                    <span>{{ serviceNames(provider) }}</span>
+                  </div>
+                  <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mt-3 pt-3 border-top">
+                    <span class="fw-semibold">{{ startingPrice(provider) }}</span>
+                    <div class="d-flex gap-2">
+                      <a class="btn btn-outline-primary btn-sm" [routerLink]="providerDetailsUrl(provider.providerId)">View profile</a>
+                      @if (role === 'guest') {
+                        <a
+                          class="btn btn-primary btn-sm"
+                          routerLink="/login"
+                          [queryParams]="bookingLoginQuery(provider.providerId, selectedServiceId || provider.services[0]?.serviceId)"
+                        >Sign in to book</a>
+                      } @else {
+                        <a
+                          class="btn btn-primary btn-sm"
+                          [queryParams]="{ serviceId: selectedServiceId || provider.services[0]?.serviceId || null }"
+                          [routerLink]="bookingUrl(provider.providerId)"
+                        >Request booking</a>
+                      }
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          }
+        </div>
+        @if (discoveryTotalPages > 1) {
+          <div class="d-flex align-items-center justify-content-between gap-3 mt-3">
+            <button class="btn btn-outline-secondary btn-sm" type="button" [disabled]="discoveryPage <= 1" (click)="searchProviders(discoveryPage - 1)">Previous</button>
+            <span class="small text-body-secondary">Page {{ discoveryPage }} of {{ discoveryTotalPages }}</span>
+            <button class="btn btn-outline-secondary btn-sm" type="button" [disabled]="discoveryPage >= discoveryTotalPages" (click)="searchProviders(discoveryPage + 1)">Next</button>
+          </div>
+        }
+      } @else {
+        <div class="empty-state card">
+          <div class="card-body">
+            <h2 class="h5">No providers match those filters</h2>
+            <p class="text-body-secondary mb-0">Try another category, service, city or availability day.</p>
+          </div>
+        </div>
+      }
+    }
+
+    @case ('provider-details') {
+      @if (detailLoading) {
+        <div class="card"><div class="card-body" role="status">Loading provider details…</div></div>
+      } @else if (detailError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3" role="alert">
+          <span>{{ detailError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviderDetail()">Retry</button>
+        </div>
+      } @else if (providerDetail; as provider) {
+        <section class="card provider-profile-card mb-4">
+          <div class="card-body p-4 p-lg-5">
+            <div class="d-flex flex-wrap align-items-start gap-4">
+              <div class="provider-avatar provider-avatar-lg">{{ providerInitials(provider.fullName) }}</div>
+              <div class="flex-grow-1">
+                <div class="d-flex flex-wrap align-items-center gap-2">
+                  <h2 class="h3 mb-0">{{ provider.fullName }}</h2>
+                  <span class="verified-label">✓ Approved provider</span>
+                </div>
+                <p class="text-body-secondary mt-2 mb-2">{{ providerLocation(provider) }}</p>
+                <div class="small text-body-secondary">{{ reviewTotalCount }} public review record{{ reviewTotalCount === 1 ? '' : 's' }}</div>
+              </div>
+              <div class="booking-summary">
+                <div class="fw-semibold">{{ startingPrice(provider) }}</div>
+                @if (role === 'guest') {
+                  <a
+                    class="btn btn-primary mt-3"
+                    routerLink="/login"
+                    [queryParams]="bookingLoginQuery(provider.providerId, provider.services[0]?.serviceId)"
+                  >Sign in to request a booking</a>
+                } @else {
+                  <a
+                    class="btn btn-primary mt-3"
+                    [queryParams]="{ serviceId: provider.services[0]?.serviceId || null }"
+                    [routerLink]="bookingUrl(provider.providerId)"
+                  >Request a booking</a>
+                }
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="row g-3">
+          <div class="col-12 col-lg-7">
+            <section class="card h-100">
+              <div class="card-body p-4">
+                <h3 class="h5">About {{ provider.fullName }}</h3>
+                <p class="text-body-secondary">{{ provider.bio || 'No public biography provided.' }}</p>
+                <h4 class="h6 mt-4">Services offered</h4>
+                @for (service of provider.services; track service.serviceId) {
+                  <article class="border-top py-3">
+                    <div class="fw-semibold">{{ service.name }}</div>
+                    <div class="small text-body-secondary">
+                      {{ service.categoryName }} · {{ service.experienceYears }} year{{ service.experienceYears === 1 ? '' : 's' }} experience
+                    </div>
+                    <div class="small mt-1">
+                      {{ service.startingPrice !== null ? 'Starting price: ' + service.startingPrice : 'Starting price not provided' }}
+                    </div>
+                  </article>
+                }
+                <h4 class="h6 mt-4">Service areas</h4>
+                @if (provider.serviceAreas.length) {
+                  <div class="d-grid gap-2">
+                    @for (area of provider.serviceAreas; track $index) {
+                      <div class="category-chip">{{ serviceLocation(area) }}</div>
+                    }
+                  </div>
+                } @else {
+                  <p class="text-body-secondary small mb-0">No public service areas provided.</p>
+                }
+                <h4 class="h6 mt-4">Availability</h4>
+                @if (provider.availability.length) {
+                  <div class="d-grid gap-2">
+                    @for (interval of provider.availability; track $index) {
+                      <div class="small">
+                        <strong>{{ interval.dayOfWeek }}</strong>
+                        · {{ formatTime(interval.startTime) }}–{{ formatTime(interval.endTime) }}
+                      </div>
+                    }
+                  </div>
+                } @else {
+                  <p class="text-body-secondary small mb-0">No availability has been published.</p>
+                }
+              </div>
+            </section>
+          </div>
+          <div class="col-12 col-lg-5">
+            <section class="card h-100">
+              <div class="card-body p-4">
+                <h3 class="h5">Recent customer feedback</h3>
+                @if (reviewsLoading) {
+                  <div class="small text-body-secondary" role="status">Loading reviews…</div>
+                } @else if (reviewsError) {
+                  <div class="alert alert-warning" role="alert">
+                    <span>{{ reviewsError }}</span>
+                    <button class="btn btn-outline-warning btn-sm ms-2" type="button" (click)="loadProviderReviews()">Retry</button>
+                  </div>
+                } @else if (providerReviews.length) {
+                  @for (review of providerReviews; track review.id) {
+                    <article class="compact-review">
+                      @if (review.rating !== null) {
+                        <div class="rating-line">★ {{ review.rating }} <span>· {{ formatDate(review.createdAt) }}</span></div>
+                      } @else {
+                        <div class="small text-body-secondary">{{ formatDate(review.createdAt) }}</div>
+                      }
+                      <p class="mb-1 mt-2">{{ review.comment || 'No written comment was provided.' }}</p>
+                    </article>
+                  }
+                  @if (reviewTotalPages > 1) {
+                    <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                      <button class="btn btn-outline-secondary btn-sm" type="button" [disabled]="reviewPage <= 1" (click)="loadProviderReviews(reviewPage - 1)">Previous</button>
+                      <span class="small text-body-secondary">{{ reviewPage }} / {{ reviewTotalPages }}</span>
+                      <button class="btn btn-outline-secondary btn-sm" type="button" [disabled]="reviewPage >= reviewTotalPages" (click)="loadProviderReviews(reviewPage + 1)">Next</button>
+                    </div>
+                  }
+                } @else {
+                  <p class="text-body-secondary small mb-0">No public reviews are available for this provider.</p>
+                }
+                @if (role === 'guest') {
+                  <a
+                    class="btn btn-outline-primary btn-sm mt-3"
+                    [queryParams]="reviewLoginQuery()"
+                    routerLink="/login"
+                  >Sign in to leave a review</a>
+                }
+              </div>
+            </section>
+          </div>
+        </div>
+      } @else {
+        <div class="empty-state card">
+          <div class="card-body">
+            <h2 class="h5">Provider not found</h2>
+            <a [routerLink]="serviceDiscoveryUrl">Return to service discovery</a>
+          </div>
+        </div>
+      }
+    }
+
+    @case ('booking-form') {
+      @if (detailLoading) {
+        <section class="card"><div class="card-body p-4" role="status">Loading provider and service details…</div></section>
+      } @else if (detailError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3" role="alert">
+          <span>{{ detailError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviderDetail()">Retry</button>
+        </div>
+      } @else if (providerDetail; as provider) {
+        <div class="row g-4">
+          <div class="col-12 col-lg-8">
+            <form class="card" (ngSubmit)="submitBooking()" #bookingForm="ngForm">
+              <div class="card-body p-4">
+                <h2 class="h5 mb-1">Appointment details</h2>
+                <p class="text-body-secondary small mb-4">A service request is created first, followed by a booking request for {{ provider.fullName }}.</p>
+                @if (bookingError) {
+                  <div class="alert alert-danger" role="alert">
+                    <div>{{ bookingError }}</div>
+                    @for (entry of bookingFieldErrorEntries; track entry[0]) {
+                      @for (message of entry[1]; track message) {
+                        <div class="small mt-1">{{ entry[0] }}: {{ message }}</div>
+                      }
+                    }
+                  </div>
+                }
+                @if (createdBooking; as booking) {
+                  <div class="alert alert-success" role="status">
+                    <strong>Booking request created.</strong>
+                    <div>Status: {{ booking.status }}</div>
+                    <div class="small">Service request status: {{ booking.serviceRequest.status }}</div>
+                  </div>
+                } @else if (createdServiceRequest) {
+                  <div class="alert alert-warning" role="status">
+                    Your request details were saved, but the booking could not be completed.
+                    Return to the provider and start a new request with a different available time.
+                  </div>
+                }
+                <fieldset class="row g-3" [disabled]="createdServiceRequest !== null">
+                  <div class="col-12">
+                    <label class="form-label" for="booking-service">Service</label>
+                    <select id="booking-service" [(ngModel)]="bookingSelectedServiceId" class="form-select" name="serviceId" required [disabled]="createdServiceRequest !== null">
+                      @for (service of provider.services; track service.serviceId) {
+                        <option [value]="service.serviceId">{{ service.name }} · {{ service.categoryName }}</option>
+                      }
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="service-description">What do you need help with?</label>
+                    <textarea
+                      id="service-description"
+                      [(ngModel)]="bookingOriginalDescription"
+                      class="form-control"
+                      name="serviceDescription"
+                      placeholder="Describe the issue, service or any details the provider should know."
+                      required
+                      maxlength="2000"
+                      rows="4"
+                    ></textarea>
+                    @for (message of bookingFieldMessages('OriginalDescription'); track message) {
+                      <div class="text-danger small mt-1">{{ message }}</div>
+                    }
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="problem-description">Problem description <span class="fw-normal">(optional)</span></label>
+                    <textarea id="problem-description" [(ngModel)]="bookingProblemDescription" class="form-control" name="problemDescription" maxlength="2000" rows="3"></textarea>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-date">Preferred date</label>
+                    <input id="booking-date" [(ngModel)]="bookingPreferredDate" class="form-control" name="bookingDate" required type="date" />
+                    @for (message of bookingFieldMessages('PreferredDate'); track message) {
+                      <div class="text-danger small mt-1">{{ message }}</div>
+                    }
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-urgency">Urgency <span class="fw-normal">(optional)</span></label>
+                    <select id="booking-urgency" [(ngModel)]="bookingUrgency" class="form-select" name="urgency">
+                      <option value="">Not specified</option>
+                      <option>Low</option><option>Medium</option><option>High</option><option>Emergency</option>
+                    </select>
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-start-time">Preferred start time</label>
+                    <input id="booking-start-time" [(ngModel)]="bookingPreferredStartTime" class="form-control" name="bookingStartTime" required type="time" />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-end-time">Preferred end time</label>
+                    <input id="booking-end-time" [(ngModel)]="bookingPreferredEndTime" class="form-control" name="bookingEndTime" required type="time" />
+                    @for (message of bookingFieldMessages('PreferredEndTime'); track message) {
+                      <div class="text-danger small mt-1">{{ message }}</div>
+                    }
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="booking-timezone">Time zone ID</label>
+                    <input id="booking-timezone" [(ngModel)]="bookingTimeZoneId" class="form-control" name="timeZoneId" required maxlength="100" />
+                    @for (message of bookingFieldMessages('TimeZoneId'); track message) {
+                      <div class="text-danger small mt-1">{{ message }}</div>
+                    }
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-locality">Locality <span class="fw-normal">(optional)</span></label>
+                    <input id="booking-locality" [(ngModel)]="bookingLocality" class="form-control" name="locality" maxlength="200" />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-city">City</label>
+                    <input id="booking-city" [(ngModel)]="bookingCity" class="form-control" name="city" required maxlength="200" />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-state">State</label>
+                    <input id="booking-state" [(ngModel)]="bookingState" class="form-control" name="state" required maxlength="200" />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-country">Country</label>
+                    <input id="booking-country" [(ngModel)]="bookingCountry" class="form-control" name="country" required maxlength="200" />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label class="form-label" for="booking-postal-code">Postal code <span class="fw-normal">(optional)</span></label>
+                    <input id="booking-postal-code" [(ngModel)]="bookingPostalCode" class="form-control" name="postalCode" maxlength="32" />
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <label class="form-label" for="booking-latitude">Latitude <span class="fw-normal">(optional)</span></label>
+                    <input id="booking-latitude" [(ngModel)]="bookingLatitude" class="form-control" name="latitude" min="-90" max="90" step="any" type="number" />
+                  </div>
+                  <div class="col-6 col-md-3">
+                    <label class="form-label" for="booking-longitude">Longitude <span class="fw-normal">(optional)</span></label>
+                    <input id="booking-longitude" [(ngModel)]="bookingLongitude" class="form-control" name="longitude" min="-180" max="180" step="any" type="number" />
+                  </div>
+                </fieldset>
+                @if (createdServiceRequest && !createdBooking) {
+                  <p class="text-body-secondary small mt-2 mb-0">
+                    Your original request details are kept while you retry the booking.
+                  </p>
+                }
+                @if (preferredTimeOrderInvalid) {
+                  <div class="text-danger small mt-2">Preferred end time must be after the start time.</div>
+                }
+                <div class="d-flex flex-wrap gap-2 mt-4">
+                  <button class="btn btn-primary" [disabled]="bookingForm.invalid || preferredTimeOrderInvalid || bookingSubmitting || createdBooking !== null" type="submit">
+                    {{ bookingSubmitting ? 'Submitting…' : createdServiceRequest ? 'Retry booking request' : 'Send booking request' }}
+                  </button>
+                  <a class="btn btn-outline-secondary" [routerLink]="['/customer/providers', provider.providerId]">Back to provider</a>
+                </div>
+              </div>
+            </form>
+          </div>
+          <div class="col-12 col-lg-4">
+            <aside class="card booking-summary">
+              <div class="card-body p-4">
+                <div class="provider-avatar mb-3">{{ providerInitials(provider.fullName) }}</div>
+                <h2 class="h6 mb-1">{{ provider.fullName }}</h2>
+                <p class="text-body-secondary small">{{ bookingService?.name || 'Select a service' }}</p>
+                <hr />
+                <div class="d-flex justify-content-between gap-3">
+                  <span class="text-body-secondary">Starting price</span>
+                  <strong>{{ bookingService?.startingPrice !== null && bookingService ? bookingService.startingPrice : 'On request' }}</strong>
+                </div>
+                <p class="small text-body-secondary mt-3 mb-0">The provider will confirm the final scope and price before work begins.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      } @else {
+        <div class="empty-state card"><div class="card-body">Choose a provider from <a routerLink="/customer/services">service discovery</a> to request a booking.</div></div>
+      }
+    }
+
+    @case ('customer-bookings') {
+      @if (customerBookingsLoading) {
+        <section class="card"><div class="card-body" role="status">Loading your bookings…</div></section>
+      } @else if (customerBookingsError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <span>{{ customerBookingsError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadCustomerBookings()">Retry</button>
+        </div>
+      } @else if (customerBookings.length) {
+      <section class="card table-card">
+        <div class="card-body">
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead><tr><th>Service</th><th>Provider</th><th>Date &amp; time</th><th>Status</th></tr></thead>
+              <tbody>
+                @for (booking of customerBookings; track booking.id) {
+                  <tr>
+                    <td><div class="fw-semibold">{{ booking.serviceRequest.serviceName || booking.serviceRequest.originalDescription }}</div></td>
+                    <td>{{ providerName(booking.providerId) }}</td>
+                    <td>{{ bookingDateTime(booking) }}</td>
+                    <td><span [class]="'status-pill ' + statusClass(booking.status)">{{ booking.status }}</span></td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      } @else {
+        <div class="empty-state card"><div class="card-body"><h2 class="h5">No bookings yet</h2><p class="text-body-secondary mb-0">Bookings created for your account will appear here.</p></div></div>
+      }
+    }
+
+    @case ('customer-reviews') {
+      @if (customerBookingsLoading) {
+        <div class="alert alert-info" role="status">Loading completed bookings…</div>
+      } @else if (customerBookingsError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <span>{{ customerBookingsError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadCustomerBookings()">Retry</button>
+        </div>
+      }
+      <div class="row g-4">
+        <div class="col-12 col-lg-8">
+          <form class="card" (ngSubmit)="submitReview()" #reviewForm="ngForm">
+            <div class="card-body p-4">
+              <h2 class="h5">Leave a review</h2>
+              <p class="text-body-secondary small">Reviews help customers compare their options.</p>
+              <label class="form-label mt-2" for="review-booking">Completed booking</label>
+              <select id="review-booking" [(ngModel)]="selectedReviewBookingId" class="form-select" name="reviewBooking" required>
+                <option value="">Choose a completed booking</option>
+                @for (booking of completedCustomerBookings; track booking.id) {
+                  <option [value]="booking.id">{{ booking.serviceRequest.serviceName || booking.serviceRequest.originalDescription }} · {{ providerName(booking.providerId) }}</option>
+                }
+              </select>
+              <label class="form-label mt-3" for="review-rating">Overall rating</label>
+              <select id="review-rating" [(ngModel)]="reviewRating" class="form-select" name="reviewRating">
+                <option [ngValue]="5">5 — Excellent</option>
+                <option [ngValue]="4">4 — Good</option>
+                <option [ngValue]="3">3 — Average</option>
+                <option [ngValue]="2">2 — Below expectations</option>
+                <option [ngValue]="1">1 — Poor</option>
+              </select>
+              <label class="form-label mt-3" for="review-comment">Your experience</label>
+              <textarea id="review-comment" [(ngModel)]="reviewComment" class="form-control" name="reviewComment" placeholder="How was the workmanship, punctuality and communication?" maxlength="2000" rows="4"></textarea>
+              @if (customerReviewError) { <div class="alert alert-danger mt-3">{{ customerReviewError }}</div> }
+              @if (customerReviewSuccess) { <div class="alert alert-success mt-3">{{ customerReviewSuccess }}</div> }
+              <button class="btn btn-primary mt-3" [disabled]="reviewForm.invalid || customerReviewLoading || customerBookingsLoading || completedCustomerBookings.length === 0" type="submit">
+                {{ customerReviewLoading ? 'Submitting…' : 'Submit review' }}
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    }
+
+    @case ('provider-dashboard') {
+      <div class="row g-3">
+        <div class="col-12 col-xl-7">
+          <section class="card h-100">
+            <div class="card-body p-4">
+              <h2 class="h5 mb-1">Booking requests</h2>
+              @if (providerBookingsLoading) {
+                <p class="text-body-secondary mb-3">Loading booking requests…</p>
+              } @else if (providerBookingsError) {
+                <p class="text-danger mb-3">{{ providerBookingsError }}</p>
+              } @else if (providerBookings.length) {
+                <p class="text-body-secondary mb-3">
+                  {{ providerBookings.length }} booking request{{ providerBookings.length === 1 ? '' : 's' }}
+                  · {{ pendingProviderBookingsCount }} awaiting response
+                </p>
+              } @else {
+                <p class="text-body-secondary mb-3">No booking requests yet.</p>
+              }
+              <a class="btn btn-outline-primary" routerLink="/provider/requests">Open booking requests</a>
+            </div>
+          </section>
+        </div>
+        <div class="col-12 col-xl-5">
+          <section class="card h-100">
+            <div class="card-body p-4">
+              <h2 class="h5">Verification</h2>
+              @if (providerLoading) {
+                <p class="text-body-secondary">Loading profile status…</p>
+              } @else if (providerProfile) {
+                <span [class]="'status-pill ' + (providerProfile.verificationStatus === 'Approved' ? 'status-positive' : 'status-pending')">
+                  {{ providerProfile.verificationStatus }}
+                </span>
+                <p class="text-body-secondary mt-3 mb-0">Review and update the supported public profile fields.</p>
+              } @else {
+                <p class="text-body-secondary">Profile status is unavailable.</p>
+              }
+              <a class="btn btn-outline-primary mt-4" routerLink="/provider/profile">Update profile</a>
+            </div>
+          </section>
+        </div>
+      </div>
+      <section class="card mt-3">
+        <div class="card-body p-4">
+          <div class="section-heading">
+            <div><h2 class="h5 mb-1">Your active services</h2><p class="small text-body-secondary mb-0">Services visible to customers in your area.</p></div>
+            <a class="text-link" routerLink="/provider/services">Manage services</a>
+          </div>
+          @if (providerLoading) {
+            <div class="text-body-secondary small">Loading your services…</div>
+          } @else if (providerError) {
+            <div class="alert alert-danger mb-0 d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <span>{{ providerError }}</span>
+              <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviderDashboard()">Retry</button>
+            </div>
+          } @else if (activeProviderServices.length) {
+            <div class="service-chip-list">
+              @for (service of activeProviderServices; track service.serviceId) {
+                <span class="category-chip">
+                  {{ service.serviceName }}
+                  <span class="text-body-secondary">· {{ service.categoryName }}</span>
+                </span>
+              }
+            </div>
+          } @else {
+            <p class="text-body-secondary small mb-0">No active services are configured.</p>
+          }
+        </div>
+      </section>
+    }
+
+    @case ('provider-services') {
+      @if (providerSuccess) {
+        <div class="alert alert-success" role="status">{{ providerSuccess }}</div>
+      }
+      @if (providerError) {
+        <div class="alert alert-danger" role="alert">
+          <div>{{ providerError }}</div>
+          @for (entry of providerFieldErrorEntries; track entry[0]) {
+            @for (message of entry[1]; track message) {
+              <div class="small mt-1">{{ entry[0] }}: {{ message }}</div>
+            }
+          }
+          <button class="btn btn-outline-danger btn-sm mt-2" type="button" (click)="loadProviderServices()">Retry</button>
+        </div>
+      }
+      @if (providerLoading) {
+        <section class="card"><div class="card-body p-4" role="status">Loading provider services…</div></section>
+      } @else {
+      <section class="card mb-4">
+        <div class="card-body p-4">
+          <div class="section-heading">
+            <div>
+              <h2 class="h5 mb-1">Your service offerings</h2>
+              <p class="small text-body-secondary mb-0">Select catalogue services and provide supported experience/pricing details.</p>
+            </div>
+          </div>
+          @if (providerServiceRows.length) {
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead><tr><th>Selected</th><th>Service</th><th>Category</th><th>Experience years</th><th>Starting price</th></tr></thead>
+                <tbody>
+                  @for (service of providerServiceRows; track service.serviceId; let index = $index) {
+                    <tr>
+                      <td>
+                        <input
+                          [(ngModel)]="service.selected"
+                          class="form-check-input"
+                          [name]="'selected-service-' + index"
+                          type="checkbox"
+                        />
+                      </td>
+                      <td class="fw-semibold">{{ service.serviceName }}</td>
+                      <td>{{ service.categoryName }}</td>
+                      <td>
+                        <input
+                          [(ngModel)]="service.experienceYears"
+                          class="form-control"
+                          [name]="'experience-' + index"
+                          min="0"
+                          max="80"
+                          type="number"
+                        />
+                      </td>
+                      <td>
+                        <input
+                          [(ngModel)]="service.startingPrice"
+                          class="form-control"
+                          [name]="'price-' + index"
+                          min="0"
+                          step="0.01"
+                          type="number"
+                          placeholder="Optional"
+                        />
+                      </td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+            <div class="d-flex justify-content-end mt-3">
+              <button class="btn btn-primary" type="button" [disabled]="providerSaving" (click)="saveProviderServices()">
+                {{ providerSaving ? 'Saving…' : 'Save services' }}
+              </button>
+            </div>
+          } @else {
+            <p class="text-body-secondary mb-0">No active catalogue services are available.</p>
+          }
+        </div>
+      </section>
+      @if (inactiveProviderServices.length) {
+        <section class="card">
+          <div class="card-body p-4">
+            <h2 class="h6">Inactive historical services</h2>
+            <div class="d-flex flex-wrap gap-2">
+              @for (service of inactiveProviderServices; track service.serviceId) {
+                <span class="category-chip">{{ service.serviceName }} · {{ service.categoryName }}</span>
+              }
+            </div>
+          </div>
+        </section>
+      }
+      }
+    }
+
+    @case ('provider-requests') {
+      @if (providerBookingsLoading) {
+        <section class="card"><div class="card-body p-4">Loading booking requests…</div></section>
+      } @else if (providerBookingsError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <span>{{ providerBookingsError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviderBookings()">Retry</button>
+        </div>
+      } @else if (providerBookings.length) {
+        <section class="card table-card"><div class="card-body"><div class="table-responsive">
+          <table class="table align-middle">
+            <thead><tr><th>Request</th><th>Appointment</th><th>Location</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+              @for (booking of providerBookings; track booking.id) {
+                <tr>
+                  <td><div class="fw-semibold">{{ booking.serviceRequest.serviceName || booking.serviceRequest.originalDescription }}</div></td>
+                  <td>{{ bookingDateTime(booking) }}</td>
+                  <td>{{ booking.serviceRequest.locality || booking.serviceRequest.city }} · {{ booking.serviceRequest.state }}, {{ booking.serviceRequest.country }}</td>
+                  <td><span [class]="'status-pill ' + statusClass(booking.status)">{{ booking.status }}</span></td>
+                  <td>
+                    @if (booking.status === 'Pending') {
+                      <div class="d-flex gap-2">
+                        <button class="btn btn-primary btn-sm" type="button" (click)="updateProviderBooking(booking.id, 'accept')">Accept</button>
+                        <button class="btn btn-outline-secondary btn-sm" type="button" (click)="updateProviderBooking(booking.id, 'reject')">Reject</button>
+                      </div>
+                    } @else if (booking.status === 'Accepted') {
+                      <button class="btn btn-primary btn-sm" type="button" (click)="updateProviderBooking(booking.id, 'complete')">Complete</button>
+                    } @else {
+                      <span class="small text-body-secondary">No action available</span>
+                    }
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div></div></section>
+      } @else {
+        <div class="empty-state card"><div class="card-body"><h2 class="h5">No booking requests</h2><p class="text-body-secondary mb-0">Requests for this provider account will appear here.</p></div></div>
+      }
+    }
+
+    @case ('provider-reviews') {
+      <section class="card">
+        <div class="card-body p-4">
+          <h2 class="h5">Provider review summary unavailable</h2>
+          <p class="text-body-secondary mb-0">
+            Public customer reviews are shown on provider profile pages. A private provider review summary is not available yet.
+          </p>
+        </div>
+      </section>
+    }
+
+    @case ('customer-profile') {
+      <ng-container *ngTemplateOutlet="profileForm"></ng-container>
+    }
+
+    @case ('provider-profile') {
+      @if (providerSuccess) {
+        <div class="alert alert-success" role="status">{{ providerSuccess }}</div>
+      }
+      @if (providerError) {
+        <div class="alert alert-danger" role="alert">
+          <div>{{ providerError }}</div>
+          @for (entry of providerFieldErrorEntries; track entry[0]) {
+            @for (message of entry[1]; track message) {
+              <div class="small mt-1">{{ entry[0] }}: {{ message }}</div>
+            }
+          }
+        </div>
+      }
+      @if (providerLoading) {
+        <section class="card"><div class="card-body p-4" role="status">Loading provider profile…</div></section>
+      } @else if (providerProfile) {
+        <form class="card" (ngSubmit)="saveProviderProfile()" #providerProfileFormRef="ngForm">
+          <div class="card-body p-4">
+            <div class="profile-heading">
+              <div class="profile-avatar">{{ providerProfile.fullName.split(' ')[0]?.[0] }}{{ providerProfile.fullName.split(' ')[1]?.[0] }}</div>
+              <div>
+                <h2 class="h5 mb-1">{{ providerProfile.fullName }}</h2>
+                <p class="text-body-secondary mb-0">{{ providerProfile.email }}</p>
+              </div>
+              <span [class]="'status-pill ms-auto ' + (providerProfile.verificationStatus === 'Approved' ? 'status-positive' : 'status-pending')">
+                {{ providerProfile.verificationStatus }}
+              </span>
+            </div>
+            <div class="row g-3 mt-2">
+              <div class="col-12">
+                <label class="form-label" for="provider-bio">Bio</label>
+                <textarea id="provider-bio" [(ngModel)]="providerProfileForm.bio" class="form-control" name="providerBio" maxlength="1000" rows="3"></textarea>
+                @for (message of providerFieldMessages('Bio'); track message) { <div class="text-danger small mt-1">{{ message }}</div> }
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="provider-locality">Locality</label>
+                <input id="provider-locality" [(ngModel)]="providerProfileForm.locality" class="form-control" name="providerLocality" maxlength="100" />
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="provider-city">City</label>
+                <input id="provider-city" [(ngModel)]="providerProfileForm.city" class="form-control" name="providerCity" required maxlength="100" />
+                @for (message of providerFieldMessages('City'); track message) { <div class="text-danger small mt-1">{{ message }}</div> }
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="provider-state">State</label>
+                <input id="provider-state" [(ngModel)]="providerProfileForm.state" class="form-control" name="providerState" required maxlength="100" />
+                @for (message of providerFieldMessages('State'); track message) { <div class="text-danger small mt-1">{{ message }}</div> }
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="provider-country">Country</label>
+                <input id="provider-country" [(ngModel)]="providerProfileForm.country" class="form-control" name="providerCountry" required maxlength="100" />
+                @for (message of providerFieldMessages('Country'); track message) { <div class="text-danger small mt-1">{{ message }}</div> }
+              </div>
+              <div class="col-12 col-md-6">
+                <label class="form-label" for="provider-postal-code">Postal code</label>
+                <input id="provider-postal-code" [(ngModel)]="providerProfileForm.postalCode" class="form-control" name="providerPostalCode" maxlength="20" />
+              </div>
+            </div>
+            <button class="btn btn-primary mt-4" [disabled]="providerProfileFormRef.invalid || providerSaving" type="submit">
+              {{ providerSaving ? 'Saving…' : 'Save profile' }}
+            </button>
+          </div>
+        </form>
+
+        <section class="card mt-3">
+          <div class="card-body p-4">
+            <div class="section-heading">
+              <div><h2 class="h5 mb-1">Service areas</h2></div>
+              <button class="btn btn-outline-primary btn-sm" type="button" (click)="addServiceArea()">Add area</button>
+            </div>
+            @if (providerServiceAreas.length) {
+              @for (area of providerServiceAreas; track $index; let index = $index) {
+                <div class="row g-2 align-items-end border-top py-3">
+                  <div class="col-12 col-lg-2"><label class="form-label">Locality</label><input [(ngModel)]="area.locality" class="form-control" [name]="'area-locality-' + index" maxlength="200" /></div>
+                  <div class="col-12 col-md-4 col-lg-2"><label class="form-label">City</label><input [(ngModel)]="area.city" class="form-control" [name]="'area-city-' + index" required maxlength="200" /></div>
+                  <div class="col-12 col-md-4 col-lg-2"><label class="form-label">State</label><input [(ngModel)]="area.state" class="form-control" [name]="'area-state-' + index" required maxlength="200" /></div>
+                  <div class="col-12 col-md-4 col-lg-2"><label class="form-label">Country</label><input [(ngModel)]="area.country" class="form-control" [name]="'area-country-' + index" required maxlength="200" /></div>
+                  <div class="col-12 col-lg-2"><label class="form-label">Postal code</label><input [(ngModel)]="area.postalCode" class="form-control" [name]="'area-postal-' + index" maxlength="32" /></div>
+                  <div class="col-12 col-lg-2"><button class="btn btn-outline-danger w-100" type="button" (click)="removeServiceArea(index)">Remove</button></div>
+                </div>
+              }
+            } @else {
+              <p class="text-body-secondary small">
+                No service areas have been added. Add the locations where you are available to work.
+              </p>
+            }
+            <button class="btn btn-primary mt-2" type="button" [disabled]="providerSaving" (click)="saveServiceAreas()">Save service areas</button>
+          </div>
+        </section>
+
+        <section class="card mt-3">
+          <div class="card-body p-4">
+            <div class="section-heading">
+              <div><h2 class="h5 mb-1">Weekly availability</h2></div>
+              <button class="btn btn-outline-primary btn-sm" type="button" (click)="addAvailability()">Add interval</button>
+            </div>
+            @if (providerAvailability.length) {
+              @for (interval of providerAvailability; track $index; let index = $index) {
+                <div class="row g-2 align-items-end border-top py-3">
+                  <div class="col-12 col-md-4">
+                    <label class="form-label">Day</label>
+                    <select [(ngModel)]="interval.dayOfWeek" class="form-select" [name]="'availability-day-' + index">
+                      <option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+                    </select>
+                  </div>
+                  <div class="col-6 col-md-3"><label class="form-label">Start</label><input [(ngModel)]="interval.startTime" class="form-control" [name]="'availability-start-' + index" type="time" /></div>
+                  <div class="col-6 col-md-3"><label class="form-label">End</label><input [(ngModel)]="interval.endTime" class="form-control" [name]="'availability-end-' + index" type="time" /></div>
+                  <div class="col-12 col-md-2"><button class="btn btn-outline-danger w-100" type="button" (click)="removeAvailability(index)">Remove</button></div>
+                </div>
+              }
+            } @else {
+              <p class="text-body-secondary small">
+                No available days or times have been added. Add your working hours so customers can request an appointment.
+              </p>
+            }
+            <button class="btn btn-primary mt-2" type="button" [disabled]="providerSaving" (click)="saveAvailability()">Save availability</button>
+          </div>
+        </section>
+      } @else {
+        <section class="card">
+          <div class="card-body p-4">
+            <p class="mb-0">Provider profile data is unavailable.</p>
+            <button class="btn btn-outline-primary btn-sm mt-3" type="button" (click)="loadProviderProfilePage()">Retry</button>
+          </div>
+        </section>
+      }
+    }
+
+    @case ('admin-dashboard') {
+      <div class="row g-3">
+        <div class="col-12 col-xl-7">
+          <section class="card h-100">
+            <div class="card-body p-4">
+              <div class="section-heading"><div><h2 class="h5 mb-1">Needs your attention</h2><p class="small text-body-secondary mb-0">Supported administrative work.</p></div></div>
+              @if (verificationLoading) {
+                <p class="text-body-secondary">Loading provider applications…</p>
+              } @else if (verificationError) {
+                <div class="alert alert-danger"><span>{{ verificationError }}</span><button class="btn btn-outline-danger btn-sm ms-2" type="button" (click)="loadProviderVerifications()">Retry</button></div>
+              } @else {
+                <a class="admin-task" routerLink="/admin/verification"><span class="task-dot task-warning"></span><span class="flex-grow-1"><strong>Provider applications</strong><small>{{ verificationRequests.length }} pending profile{{ verificationRequests.length === 1 ? '' : 's' }}</small></span><span class="task-count">{{ verificationRequests.length }}</span></a>
+              }
+              <!-- Future enhancement: complaint-management summary. -->
+            </div>
+          </section>
+        </div>
+        <!--
+        Future enhancement: platform statistics.
+        <div class="col-12 col-xl-5">
+          <section class="card h-100">
+            <div class="card-body p-4">
+              <h2 class="h5">Platform statistics</h2>
+              <p class="text-body-secondary mb-0">Platform statistics are not available yet.</p>
+            </div>
+          </section>
+        </div>
+        -->
+      </div>
+      <!--
+      Future enhancement: recent platform bookings.
+      <section class="card mt-3">
+        <div class="card-body p-4">
+          <div class="section-heading"><div><h2 class="h5 mb-1">Recent platform bookings</h2><p class="small text-body-secondary mb-0">Platform-wide booking activity is not available yet.</p></div></div>
+          <p class="text-body-secondary mb-0">Customers and providers can view their own booking activity.</p>
+        </div>
+      </section>
+      -->
+    }
+
+    @case ('admin-verification') {
+      @if (verificationError) {
+        <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3">
+          <span>{{ verificationError }}</span>
+          <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadProviderVerifications()">Retry</button>
+        </div>
+      }
+      <div class="d-flex justify-content-end mb-3">
+        <select class="form-select form-select-sm role-select" [(ngModel)]="verificationFilter" (ngModelChange)="loadProviderVerifications($event)" name="verificationFilter">
+          <option>Pending</option><option>Approved</option><option>Rejected</option><option>MoreInformationRequired</option>
+        </select>
+      </div>
+      @if (verificationLoading) {
+        <section class="card"><div class="card-body" role="status">Loading provider verifications…</div></section>
+      } @else if (verificationRequests.length) {
+      <section class="card table-card">
+        <div class="card-body">
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead><tr><th>Provider</th><th>Email</th><th>Updated</th><th>Status</th><th>Remarks</th><th>Review</th></tr></thead>
+              <tbody>
+                @for (request of verificationRequests; track request.providerId) {
+                  <tr>
+                    <td class="fw-semibold">{{ request.fullName }}</td><td>{{ request.email }}</td><td>{{ formatDate(request.updatedAt) }}</td>
+                    <td><span [class]="'status-pill ' + statusClass(request.verificationStatus)">{{ request.verificationStatus }}</span></td>
+                    <td><input class="form-control form-control-sm" [(ngModel)]="verificationRemarks[request.providerId]" [name]="'remarks-' + request.providerId" maxlength="2000" placeholder="Required for reject/request info" /></td>
+                    <td>
+                      @if (request.verificationStatus === 'Pending') {
+                        <div class="d-flex flex-wrap gap-2">
+                          <button class="btn btn-primary btn-sm" type="button" [disabled]="verificationSavingId !== null" (click)="updateProviderVerification(request, 'Approved')">Approve</button>
+                          <button class="btn btn-outline-danger btn-sm" type="button" [disabled]="verificationSavingId !== null" (click)="updateProviderVerification(request, 'Rejected')">Reject</button>
+                          <button class="btn btn-outline-secondary btn-sm" type="button" [disabled]="verificationSavingId !== null" (click)="updateProviderVerification(request, 'MoreInformationRequired')">Request info</button>
+                        </div>
+                      } @else { <span class="small text-body-secondary">Reviewed</span> }
+                    </td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      } @else {
+        <div class="empty-state card"><div class="card-body"><h2 class="h5">No provider verifications</h2><p class="text-body-secondary mb-0">No profiles match the selected status.</p></div></div>
+      }
+    }
+
+    @case ('admin-users') {
+      <section class="card"><div class="card-body p-4"><h2 class="h5">User management is unavailable</h2><p class="text-body-secondary mb-0">User listing, account activation and role management are not available yet.</p></div></section>
+    }
+
+    @case ('admin-bookings') {
+      <section class="card"><div class="card-body p-4"><h2 class="h5">Platform bookings are unavailable</h2><p class="text-body-secondary mb-0">Customers and providers can currently view only their own bookings.</p></div></section>
+    }
+
+    @case ('admin-complaints') {
+      <section class="card"><div class="card-body p-4"><h2 class="h5">Complaints are unavailable</h2><p class="text-body-secondary mb-0">Complaint management is not available yet.</p></div></section>
+    }
+  }
+</div>
+
+<ng-template #profileForm>
+  <form class="card">
+    <div class="card-body p-4">
+      <div class="profile-heading">
+        <div class="profile-avatar">{{ profileInitials }}</div>
+        <div><h2 class="h5 mb-1">{{ profileName }}</h2><p class="text-body-secondary mb-0">{{ roleLabel }} account</p></div>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-12 col-md-6"><label class="form-label" for="profile-name">Full name</label><input id="profile-name" [value]="profileName" class="form-control" readonly /></div>
+        <div class="col-12 col-md-6"><label class="form-label" for="profile-email">Email address</label><input id="profile-email" [value]="profileEmail" class="form-control" readonly type="email" /></div>
+      </div>
+      <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+        <!--
+        Future enhancement: customer profile update controls.
+        <button class="btn btn-primary" type="button" disabled>Save integration pending</button>
+        <span class="small text-body-secondary">Customer profile editing is not available yet.</span>
+        -->
+      </div>
+    </div>
+  </form>
+</ng-template>

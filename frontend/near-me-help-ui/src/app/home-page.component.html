@@ -1,0 +1,147 @@
+<!-- <copyright file="home-page.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<div class="home-page">
+  <section class="home-hero">
+    <div class="hero-copy">
+      <span class="eyebrow">LOCAL HELP, CLOSER TO HOME</span>
+      <h1>Find trusted local help for your everyday needs.</h1>
+      <p>Choose a service category or enter a city to search approved local service providers.</p>
+      <form class="home-search card" (ngSubmit)="browseServices()">
+        <div class="search-fields">
+          <div class="search-input-wrap">
+            <label for="home-city">City</label>
+            <input
+              id="home-city"
+              [(ngModel)]="city"
+              class="form-control"
+              name="city"
+              placeholder="e.g. Bengaluru"
+              maxlength="200"
+              type="search"
+            />
+          </div>
+          <div class="search-category-wrap">
+            <label for="home-category">Category</label>
+            <select id="home-category" [(ngModel)]="selectedCategoryId" class="form-select" name="category">
+              <option value="">All service categories</option>
+              @for (category of categories; track category.id) {
+                <option [value]="category.id">{{ category.name }}</option>
+              }
+            </select>
+          </div>
+          <button
+            class="btn btn-primary search-submit"
+            [disabled]="catalogLoading || (!city.trim() && !selectedCategoryId)"
+            type="submit"
+          >Find a provider</button>
+        </div>
+        <span class="guest-note">Browse the public catalogue and approved providers without signing in.</span>
+      </form>
+    </div>
+
+    <aside class="hero-aside" aria-label="How Near Me Help discovery works">
+      <div class="hero-card">
+        <div class="hero-card-icon">⌂</div>
+        <div class="hero-card-title">Public provider directory</div>
+        <div class="hero-card-location">Approved providers · Active service catalogue</div>
+        <div class="hero-rating">Results use the service area and availability filters you select.</div>
+      </div>
+    </aside>
+  </section>
+
+  <section class="home-section">
+    <div class="section-title-row">
+      <div>
+        <span class="eyebrow">START WITH A CATEGORY</span>
+        <h2>Everyday help, all in one place</h2>
+      </div>
+      <a class="text-link" routerLink="/services">Browse all services</a>
+    </div>
+    @if (catalogLoading) {
+      <div class="alert alert-info" role="status">Loading the service catalogue…</div>
+    } @else if (catalogError) {
+      <div class="alert alert-danger d-flex flex-wrap align-items-center justify-content-between gap-3" role="alert">
+        <span>{{ catalogError }}</span>
+        <button class="btn btn-outline-danger btn-sm" type="button" (click)="loadCatalog()">Retry</button>
+      </div>
+    } @else if (categories.length) {
+      <div class="category-grid">
+        @for (category of categories; track category.id; let index = $index) {
+          <a
+            class="category-card"
+            [queryParams]="{ categoryId: category.id }"
+            routerLink="/services"
+          >
+            <span class="category-icon">{{ ['⌁', 'ϟ', '▧', '✦'][index % 4] }}</span>
+            <span class="category-name">{{ category.name }}</span>
+            <span class="category-arrow" aria-hidden="true">→</span>
+          </a>
+        }
+      </div>
+    } @else {
+      <div class="alert alert-secondary">No active service categories are currently available.</div>
+    }
+  </section>
+
+  <section class="home-section featured-section">
+    <div class="section-title-row">
+      <div>
+        <span class="eyebrow">FIND A LOCAL PROFESSIONAL</span>
+        <h2>Search approved providers</h2>
+      </div>
+      <a class="text-link" routerLink="/services">Open provider discovery</a>
+    </div>
+    <div class="card featured-provider">
+      <div class="card-body">
+        <p class="mb-2">
+          Select a service category or enter your city above to discover approved local professionals.
+        </p>
+        <p class="text-body-secondary small mb-0">
+          Explore provider profiles, services, service areas, availability and customer reviews.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section how-it-works">
+    <div class="section-title-row">
+      <div>
+        <span class="eyebrow">A SIMPLE WAY TO GET STARTED</span>
+        <h2>From service need to local help</h2>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-12 col-md-4">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Choose a service</h3>
+          <p>Start from an active category or service in the catalogue.</p>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Compare providers</h3>
+          <p>Review supported services, service areas, availability and public feedback.</p>
+        </article>
+      </div>
+      <div class="col-12 col-md-4">
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Sign in when ready</h3>
+          <p>Provider discovery is public. Booking remains a separate customer workflow.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="join-banner">
+    <div>
+      <span class="eyebrow">GROW WITH YOUR LOCAL COMMUNITY</span>
+      <h2>Offer a service in your neighbourhood?</h2>
+      <p>Build a provider profile and let nearby customers discover your work.</p>
+    </div>
+    <a class="btn btn-light" routerLink="/register/provider">Join as a provider</a>
+  </section>
+</div>

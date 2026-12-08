@@ -25,6 +25,7 @@
               }
             ],
             "styles": [
+              "@coreui/coreui/dist/css/coreui.min.css",
               "src/styles.css"
             ]
           },

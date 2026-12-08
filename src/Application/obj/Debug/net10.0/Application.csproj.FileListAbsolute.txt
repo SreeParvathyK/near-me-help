@@ -1,0 +1,50 @@
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.deps.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfoInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfo.cs
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\Application.csproj.CoreCompileInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\Application.sourcelink.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\refint\LocalService.Application.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Application\obj\Debug\net10.0\ref\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.deps.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfoInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfo.cs
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.csproj.CoreCompileInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.sourcelink.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\refint\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\ref\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.deps.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Application.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.csproj.AssemblyReference.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfoInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.AssemblyInfo.cs
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.csproj.CoreCompileInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Application.sourcelink.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\Applicat.44B5EDA2.Up2Date
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\refint\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\LocalService.Application.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Application\obj\Debug\net10.0\ref\LocalService.Application.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Application.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Application.pdb
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Application.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Application.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\bin\Debug\net10.0\LocalService.Domain.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Application.csproj.AssemblyReference.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Application\obj\Debug\net10.0\Applicat.44B5EDA2.Up2Date

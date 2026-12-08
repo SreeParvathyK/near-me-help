@@ -1,0 +1,7 @@
+@baseUrl = http://localhost:5230
+
+### Check API status
+GET {{baseUrl}}/api/health
+
+### Check database connectivity
+GET {{baseUrl}}/api/health/database

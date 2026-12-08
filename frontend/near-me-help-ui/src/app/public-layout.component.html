@@ -1,0 +1,27 @@
+<!-- <copyright file="public-layout.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<header class="public-header">
+  <div class="public-header-inner">
+    <a class="public-brand" routerLink="/" aria-label="Near Me Help home">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>Near Me Help</span>
+    </a>
+    <nav class="public-navigation" aria-label="Public navigation">
+      <a routerLink="/services" routerLinkActive="active" ariaCurrentWhenActive="page">Find a service</a>
+      <a class="provider-link" routerLink="/register/provider">For providers</a>
+      <a class="sign-in-link" routerLink="/login">Sign in</a>
+      <a class="btn btn-primary btn-sm" routerLink="/register/customer">Create account</a>
+    </nav>
+  </div>
+</header>
+
+<main class="public-main">
+  <router-outlet />
+</main>
+
+<footer class="public-footer">
+  <div class="public-footer-inner">
+    <span>© 2026 Near Me Help · Local services, made simpler.</span>
+  </div>
+</footer>

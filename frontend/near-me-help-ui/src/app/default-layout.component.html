@@ -1,0 +1,55 @@
+<!-- <copyright file="default-layout.component.html" justification="For M.Tech final year academic dissertation"> -->
+<!-- Copyright (c) 2026-2027 Sreeparvathy K -->
+<!-- </copyright> -->
+<c-sidebar
+  #sidebar="cSidebar"
+  class="sidebar sidebar-fixed border-end"
+  colorScheme="dark"
+  id="app-sidebar"
+  visible
+>
+  <c-sidebar-header class="border-bottom">
+    <c-sidebar-brand [routerLink]="['/', activeRole, 'dashboard']" class="app-brand">
+      Near Me Help
+    </c-sidebar-brand>
+  </c-sidebar-header>
+
+  <nav class="sidebar-nav" aria-label="Main navigation">
+    @for (item of navItems; track item.id) {
+      <a
+        class="nav-link"
+        [routerLink]="item.url"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page"
+      >
+        <span class="nav-icon nav-icon-bullet" aria-hidden="true"></span>
+        <span>{{ item.label }}</span>
+      </a>
+    }
+  </nav>
+
+  @if (!sidebar.narrow) {
+    <c-sidebar-footer
+      cSidebarToggle="app-sidebar"
+      class="border-top d-none d-lg-flex"
+      toggle="unfoldable"
+    >
+      <button
+        cSidebarToggler
+        aria-label="Toggle sidebar width"
+        class="sidebar-toggler"
+      ></button>
+    </c-sidebar-footer>
+  }
+</c-sidebar>
+
+<div class="workspace-wrapper d-flex flex-column min-vh-100">
+  <app-default-header />
+  <main class="workspace-main flex-grow-1">
+    <c-container [fluid]="true" class="workspace-container px-3 px-lg-4">
+      <router-outlet />
+    </c-container>
+  </main>
+  <app-default-footer />
+</div>

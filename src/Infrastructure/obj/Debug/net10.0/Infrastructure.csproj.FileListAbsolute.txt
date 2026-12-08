@@ -1,0 +1,54 @@
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.deps.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.sourcelink.json
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\refint\LocalService.Infrastructure.dll
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Z_HP Project\SreeParvathy\near-me-help\src\Infrastructure\obj\Debug\net10.0\ref\LocalService.Infrastructure.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.deps.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.sourcelink.json
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\refint\LocalService.Infrastructure.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\ref\LocalService.Infrastructure.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.deps.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Application.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Domain.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Application.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Domain.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.sourcelink.json
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\refint\LocalService.Infrastructure.dll
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Users\KSreepar\OneDrive - HP Inc\Projects\near-me-help\near-me-help\src\Infrastructure\obj\Debug\net10.0\ref\LocalService.Infrastructure.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Infrastructure.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\dotnet-test\Debug\net10.0\LocalService.Infrastructure.pdb
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Infrastructure.deps.json
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Infrastructure.dll
+C:\Users\KSreepar\.copilot\session-state\033dfa91-8b21-4d0a-a243-b6c47a8e7da4\files\api-build\Debug\net10.0\LocalService.Infrastructure.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Application.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Domain.dll
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Application.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\bin\Debug\net10.0\LocalService.Domain.pdb
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Bits_MTech\8th sem project\near-me-help\src\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
